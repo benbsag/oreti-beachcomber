@@ -1,5 +1,139 @@
 [
   {
+    "date": "2026-12-14",
+    "score": "MODERATE",
+    "swell": {
+      "peakHeight": 2.4,
+      "direction": 252,
+      "period": 12.3,
+      "favourableDirection": true,
+      "peakTimeLocal": "10:00 PM"
+    },
+    "wind": {
+      "speed": 29,
+      "direction": 277,
+      "favourable": true
+    },
+    "tide": {
+      "lowTides": [
+        "12:13"
+      ],
+      "daytimeLowTide": true,
+      "daytimeLowTideLocal": "12:13",
+      "window": "08:00-18:00",
+      "method": "harmonic"
+    },
+    "bestWalkWindow": "10:43 AM – 1:43 PM",
+    "why": "Worth a look: peak swell 2.4 m from WSW, onshore wind 29 km/h from W, daytime low tide 12:13.",
+    "dataStatus": {
+      "swell": "ok",
+      "wind": "ok",
+      "tide": "ok"
+    },
+    "forecast": [
+      {
+        "date": "2026-12-15",
+        "score": "MODERATE",
+        "swell": {
+          "peakHeight": 1.8,
+          "direction": 254,
+          "period": 8.4,
+          "favourableDirection": true,
+          "peakTimeLocal": "10:00 PM"
+        },
+        "wind": {
+          "speed": 26.2,
+          "direction": 305,
+          "favourable": false
+        },
+        "tide": {
+          "lowTides": [
+            "00:33",
+            "12:58"
+          ],
+          "daytimeLowTide": true,
+          "daytimeLowTideLocal": "12:58",
+          "window": "08:00-18:00",
+          "method": "harmonic"
+        },
+        "bestWalkWindow": "11:28 AM – 2:28 PM",
+        "why": "Worth a look: peak swell 1.8 m from WSW, offshore/cross wind 26 km/h from NW, daytime low tide 12:58.",
+        "dataStatus": {
+          "swell": "ok",
+          "wind": "ok",
+          "tide": "ok"
+        }
+      },
+      {
+        "date": "2026-12-16",
+        "score": "POOR",
+        "swell": {
+          "peakHeight": 1.1,
+          "direction": 262,
+          "period": 7.4,
+          "favourableDirection": false,
+          "peakTimeLocal": "12:00 PM"
+        },
+        "wind": {
+          "speed": 31.7,
+          "direction": 286,
+          "favourable": true
+        },
+        "tide": {
+          "lowTides": [
+            "01:18",
+            "13:46"
+          ],
+          "daytimeLowTide": true,
+          "daytimeLowTideLocal": "13:46",
+          "window": "08:00-18:00",
+          "method": "harmonic"
+        },
+        "bestWalkWindow": "12:16 – 3:16 PM",
+        "why": "Poor prospects: peak swell 1.1 m from W, onshore wind 32 km/h from WNW, daytime low tide 13:46.",
+        "dataStatus": {
+          "swell": "ok",
+          "wind": "ok",
+          "tide": "ok"
+        }
+      },
+      {
+        "date": "2026-12-17",
+        "score": "MODERATE",
+        "swell": {
+          "peakHeight": 1.6,
+          "direction": 240,
+          "period": 10.1,
+          "favourableDirection": true,
+          "peakTimeLocal": "1:00 AM"
+        },
+        "wind": {
+          "speed": 33.2,
+          "direction": 264,
+          "favourable": true
+        },
+        "tide": {
+          "lowTides": [
+            "02:07",
+            "14:37"
+          ],
+          "daytimeLowTide": true,
+          "daytimeLowTideLocal": "14:37",
+          "window": "08:00-18:00",
+          "method": "harmonic"
+        },
+        "bestWalkWindow": "1:07 – 4:07 PM",
+        "why": "Worth a look: peak swell 1.6 m from WSW, onshore wind 33 km/h from W, daytime low tide 14:37.",
+        "dataStatus": {
+          "swell": "ok",
+          "wind": "ok",
+          "tide": "ok"
+        }
+      }
+    ],
+    "generatedAt": "2026-12-14T08:06:34.319Z"
+  },
+  {
     "date": "2026-12-13",
     "score": "MODERATE",
     "swell": {
